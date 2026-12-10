@@ -32,8 +32,8 @@ function setup() {
   createPlatform(1200, 540, 100, 10);
   createPlatform(1350, 640, 100, 50, "red");
   createPlatform(1000, 407, 100, 230);
-  createPlatform(200, 407, 800, 10)
-  createPlatform(1100, 640, 100, 10)
+  createPlatform(200, 407, 800, 10);
+  createPlatform(1100, 640, 100, 10);
 
   // TODO 3 - Create Collectables
   createCollectable("diamond", 200, 170, 0.5, 0.7);
